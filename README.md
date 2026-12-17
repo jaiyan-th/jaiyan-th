@@ -1,9 +1,3 @@
-<!-- TOP DEVELOPER BANNER (working GitHub-hosted GIF) -->
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/238355349-7d484dc9-68a9-4ee6-a767-aea59035c12d.gif" width="800" alt="Developer Banner" />
-</p>
-
 <h1 align="center">👋 Hi, I'm Jaiyanth B</h1>
 
 <h3 align="center">🎓 Final Year B.Tech Computer Science & Business Systems Student</h3>
