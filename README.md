@@ -6,9 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&pause=1000&color=4F8CFF&center=true&vCenter=true&width=850&lines=Software+Engineer+%7C+Python+%26+Backend+Developer;AI+%26+LLM+Application+Developer;Building+Scalable+Backend+Systems;Always+Learning+%26+Building+Impactful+Software"/>
 </p>
 <br/>
-
 <!-- CONNECT BADGES -->
-
 <p align="center">
   <a href="https://www.linkedin.com/in/jaiyan-th/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
