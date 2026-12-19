@@ -5,7 +5,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&pause=1000&color=4F8CFF&center=true&vCenter=true&width=850&lines=Software+Engineer+%7C+Python+%26+Backend+Developer;AI+%26+LLM+Application+Developer;Building+Scalable+Backend+Systems;Always+Learning+%26+Building+Impactful+Software"/>
 </p>
-
 <br/>
 
 <!-- CONNECT BADGES -->
@@ -27,11 +26,6 @@
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jaiyan-th&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
-
 <br/>
 
 <!-- DIVIDER -->
@@ -74,6 +68,27 @@
     </td>
   </tr>
 </table>
+
+<br/>
+
+<!-- DIVIDER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=12,20,24,30"/>
+
+<br/>
+<h2 align="center">🤖 Find Me on AI Lounge</h2>
+
+<p align="center">
+  Building AI-powered applications, exploring LLMs,
+  and developing intelligent software solutions.
+</p>
+
+<p align="center">
+  <a href="https://lounge.ai/@jaiyan-th">
+    <img src="https://lounge.ai/api/badge/jaiyan-th"
+         alt="Jaiyanth on AI Lounge" height="45"/>
+  </a>
+</p>
 
 <br/>
 
